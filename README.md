@@ -42,7 +42,7 @@ Signals from text:
 
 - a complaint from one side with a high rating (3.6 and above) is only a note. It is visible in the card and does not color the cell;
 - if both sides complain in the same month, it is a medium-importance signal and one finding;
-- missing: no survey, or the comment became much shorter. Months are counted from the pair's first survey, not from the calendar.
+- missing: no survey, or the comment became much shorter. Months are counted from the pair's first survey.
 
 Month cell color:
 
